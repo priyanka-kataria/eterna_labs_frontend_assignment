@@ -13,6 +13,13 @@ A modern, real-time token trading table application built with React, TypeScript
 - **Mock Data Support**: Simulated WebSocket and token data for testing
 - **Performance Optimized**: Auto-hiding scrollbars and optimized re-renders
 
+## ScreenShot
+<img width="1898" height="962" alt="image" src="https://github.com/user-attachments/assets/28e14ef2-e633-4859-9005-6ee8b7f41142" />
+<img width="1233" height="917" alt="image" src="https://github.com/user-attachments/assets/a436bc0b-927e-44c3-8294-0732e1f458b7" />
+
+##vercel Deployed URL
+
+
 ## Project Structure
 
 ```
