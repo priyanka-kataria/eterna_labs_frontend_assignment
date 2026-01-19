@@ -79,7 +79,9 @@ export const Header = memo(function Header() {
         <div className="relative flex flex-1 min-w-0">
           <div className="flex flex-row gap-[6px] items-center overflow-x-auto no-scrollbar">
             {navItems.map((item) => (
+
               <a key={item.label} href={item.href}>
+                
                 <button
                   className={cn(
                     'flex h-[32px] px-[12px] items-center',

@@ -40,8 +40,8 @@ export const Popover = memo(function Popover({
           align={align}
           sideOffset={8}
           className={cn(
-            'z-[100] min-w-[200px] p-4',
-            'bg-zinc-900 border border-zinc-700 rounded-lg shadow-xl',
+            'z-[110] min-w-[200px] p-4',
+            'bg-zinc-100 border border-zinc-700 rounded-lg shadow-xl',
             'animate-scale-in',
             className
           )}

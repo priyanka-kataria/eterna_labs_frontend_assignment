@@ -95,28 +95,34 @@ export const ColumnHeader = memo(function ColumnHeader({
               </svg>
             </IconButton>
           </PopoverTrigger>
-          <PopoverContent side="bottom" align="end" className="min-w-[160px] p-2">
-            <div className="space-y-1">
-              <p className="text-xs text-zinc-500 px-2 py-1">Sort by</p>
-              {sortOptions.map((option) => (
-                <Tooltip key={option.value} content={option.description} side="right" delayDuration={100}>
-                  <button
-                    onClick={() => handleSortChange(option.value)}
-                    className={cn(
-                      'w-full flex items-center justify-between px-2 py-1.5 rounded',
-                      'text-xs text-left transition-colors',
-                      sortConfig.field === option.value
-                        ? 'bg-blue-500/10 text-blue-400'
-                        : 'text-zinc-400 hover:bg-zinc-800 hover:text-white'
-                    )}
-                  >
-                    <span>{option.label}</span>
-                    {getSortIcon(option.value)}
-                  </button>
-                </Tooltip>
-              ))}
-            </div>
-          </PopoverContent>
+          <PopoverContent
+  side="bottom"
+  align="end"
+  sideOffset={6}
+  className="min-w-[160px] p-2 bg-black border border-zinc-800 shadow-xl z-[1000] rounded-md"
+>
+  <div className="space-y-1">
+    <p className="text-xs text-zinc-400 px-2 py-1">Sort by</p>
+
+    {sortOptions.map((option) => (
+      <Tooltip key={option.value} content={option.description} side="right">
+        <button
+          onClick={() => handleSortChange(option.value)}
+          className={cn(
+            'w-full flex items-center justify-between px-2 py-1.5 rounded text-xs transition-colors',
+            sortConfig.field === option.value
+              ? 'bg-blue-500/10 text-blue-400'
+              : 'text-zinc-400 hover:bg-zinc-800 hover:text-white'
+          )}
+        >
+          <span>{option.label}</span>
+          {getSortIcon(option.value)}
+        </button>
+      </Tooltip>
+    ))}
+  </div>
+</PopoverContent>
+
         </Popover>
 
         {/* Preset Buttons */}

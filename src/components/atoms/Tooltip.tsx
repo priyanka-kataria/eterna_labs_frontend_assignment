@@ -37,7 +37,7 @@ export const Tooltip = memo(function Tooltip({
           align={align}
           sideOffset={4}
           className={cn(
-            'z-[150] px-3 py-1.5 text-xs text-white',
+            'z-[1000] px-3 py-1.5 text-xs text-white',
             'bg-zinc-900 border border-zinc-700 rounded-md shadow-lg',
             'animate-fade-in',
             'max-w-xs',
