@@ -6,7 +6,7 @@
 'use client';
 
 import React, { memo, useCallback } from 'react';
-import { cn } from '@/lib/utils';
+import { cn } from '@/utilities/utils';
 import { Tooltip } from '@/components/atoms/Tooltip';
 
 import { useAppDispatch, useAppSelector, setSortConfig, setSelectedPreset } from '@/store';

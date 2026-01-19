@@ -7,7 +7,7 @@
 
 import React, { memo } from 'react';
 import Image from 'next/image';
-import { cn } from '@/lib/utils';
+import { cn } from '@/utilities/utils';
 import { IconButton } from '@/components/atoms/IconButton';
 import { Tooltip } from '@/components/atoms/Tooltip';
 import {

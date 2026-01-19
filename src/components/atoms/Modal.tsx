@@ -7,7 +7,7 @@
 
 import React, { memo } from 'react';
 import * as DialogPrimitive from '@radix-ui/react-dialog';
-import { cn } from '@/lib/utils';
+import { cn } from '@/utilities/utils';
 import { X } from 'lucide-react';
 
 interface ModalProps {

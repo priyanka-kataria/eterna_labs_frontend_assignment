@@ -8,7 +8,7 @@
 'use client';
 
 import React, { memo, useState, useCallback } from 'react';
-import { cn } from '@/lib/utils';
+import { cn } from '@/utilities/utils';
 import { TokenColumn } from './TokenColumn';
 import { useAllTokens, useNewTokenSimulator, useIsDesktop } from '@/hooks';
 import { useAppDispatch, setActiveTab } from '@/store';

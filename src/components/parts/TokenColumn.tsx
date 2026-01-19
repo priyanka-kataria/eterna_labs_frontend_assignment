@@ -7,7 +7,7 @@
 'use client';
 
 import React, { memo, useCallback, useEffect, useMemo } from 'react';
-import { cn } from '@/lib/utils';
+import { cn } from '@/utilities/utils';
 import { ColumnHeader, TokenCard, TokenCardSkeletonList } from '@/components/molecules';
 import { Modal } from '@/components/atoms/Modal';
 import { TokenDetailsPopover } from '@/components/molecules';

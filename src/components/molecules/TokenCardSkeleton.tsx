@@ -6,7 +6,7 @@
 'use client';
 
 import React, { memo } from 'react';
-import { cn } from '@/lib/utils';
+import { cn } from '@/utilities/utils';
 import { Skeleton, SkeletonAvatar } from '@/components/atoms/Skeleton';
 
 interface TokenCardSkeletonProps {
